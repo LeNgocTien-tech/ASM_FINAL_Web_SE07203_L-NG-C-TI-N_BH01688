@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu - Dây Chuyền Nam Cao Cấp</title>
+    <meta name="description" content="Giới thiệu về công ty chuyên cung cấp dây chuyền nam cao cấp với chất liệu Titan, Bạc 925. Đa dạng mẫu mã, chất lượng đảm bảo." />
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS với ánh vàng và thiết kế sang trọng */
+        .about-hero {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #FF8C00 100%);
+            color: #2c3e50;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="chain" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="10" cy="10" r="2" fill="rgba(255,255,255,0.1)"/><path d="M10,8 L10,12 M8,10 L12,10" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23chain)"/></svg>');
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .about-hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(45deg, #2c3e50, #34495e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .about-hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            font-weight: 500;
+        }
+        
+        .about-content {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .about-section {
+            margin-bottom: 100px;
+        }
+        
+        .about-section h2 {
+            font-size: 3rem;
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: 700;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        .about-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #FFD700, #FFA500);
+            border-radius: 2px;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .about-card {
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .about-card:hover::before {
+            left: 100%;
+        }
+        
+        .about-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(255, 215, 0, 0.2);
+            border-color: #FFD700;
+        }
+        
+        .about-card i {
+            font-size: 4rem;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 25px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        .about-card h3 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .about-card p {
+            color: #34495e;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        
+        .story-section {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            padding: 100px 0;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .story-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="chain2" patternUnits="userSpaceOnUse" width="30" height="30"><circle cx="15" cy="15" r="3" fill="rgba(255,215,0,0.1)"/><path d="M15,12 L15,18 M12,15 L18,15" stroke="rgba(255,215,0,0.3)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23chain2)"/></svg>');
+            animation: float 8s ease-in-out infinite reverse;
+        }
+        
+        .story-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .story-text h2 {
+            font-size: 3rem;
+            color: #FFD700;
+            margin-bottom: 40px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .story-text p {
+            font-size: 1.2rem;
+            color: #ecf0f1;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+        
+        .story-image {
+            text-align: center;
+            position: relative;
+        }
+        
+        .story-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: -20px;
+            bottom: -20px;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            border-radius: 25px;
+            z-index: -1;
+            animation: rotate 10s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .story-image img {
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .story-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .values-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .value-item {
+            text-align: center;
+            padding: 40px 30px;
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .value-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #FFD700, #FFA500);
+        }
+        
+        .value-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(255, 215, 0, 0.2);
+        }
+        
+        .value-item i {
+            font-size: 3rem;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 25px;
+            animation: bounce 2s ease-in-out infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .value-item h3 {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .value-item p {
+            color: #34495e;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+        
+        
+        
+        @media (max-width: 768px) {
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .story-content {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-section h2 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="content__header">
+                <div class="logo__header">
+                    <a href="index.html">
+                        <img src="uploads/logo.png" alt="Dây Chuyền Nam" style="width: 53px">
+                    </a>
+                </div>
+                <div class="menu__header">
+                    <nav>
+                        <ul class="nav__link">
+                            <li><a href="index.html">Trang chủ</a></li>
+                            <li><a href="about.html" class="active">Giới thiệu</a></li>
+                            <li><a href="index.html#products">Sản phẩm</a></li>
+                            <li><a href="contact.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="card__head">
+                    <div class="card" id="popup_card">
+                        <img src="uploads/Group 16.png" alt="" />
+                        <span>0</span>
+                    </div>
+                </div>
+                <div class="auth__buttons">
+                    <a href="login.html" class="btn-login">Đăng nhập</a>
+                    <a href="register.html" class="btn-register">Đăng ký</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>Về Chúng Tôi</h1>
+            <p>Chuyên cung cấp dây chuyền nam cao cấp với chất liệu Titan, Bạc 925. Đa dạng mẫu mã, chất lượng đảm bảo, giao hàng toàn quốc.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="about-content">
+        <div class="container">
+            <!-- Giới thiệu chung -->
+            <section class="about-section">
+                <h2>Chúng Tôi Là Ai?</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <i class="fas fa-gem"></i>
+                        <h3>Chất Lượng Cao Cấp</h3>
+                        <p>Chúng tôi cam kết cung cấp những sản phẩm dây chuyền nam với chất liệu cao cấp nhất, từ Titan đến Bạc 925 nguyên chất.</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-palette"></i>
+                        <h3>Thiết Kế Độc Đáo</h3>
+                        <p>Mỗi sản phẩm đều được thiết kế độc đáo, phù hợp với phong cách thời trang nam hiện đại và cổ điển.</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h3>Giao Hàng Toàn Quốc</h3>
+                        <p>Dịch vụ giao hàng nhanh chóng, an toàn đến mọi tỉnh thành trên toàn quốc với chính sách bảo hành tốt nhất.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Câu chuyện -->
+            <section class="story-section">
+                <div class="container">
+                    <div class="story-content">
+                        <div class="story-text">
+                            <h2>Câu Chuyện Của Chúng Tôi</h2>
+                            <p>Được thành lập với tình yêu dành cho thời trang nam, chúng tôi bắt đầu hành trình mang đến những sản phẩm dây chuyền chất lượng cao cho phái mạnh Việt Nam.</p>
+                            <p>Với hơn 5 năm kinh nghiệm trong lĩnh vực phụ kiện nam, chúng tôi hiểu rõ nhu cầu và sở thích của khách hàng. Mỗi sản phẩm đều được chọn lọc kỹ lưỡng từ chất liệu đến thiết kế.</p>
+                            <p>Chúng tôi tin rằng một chiếc dây chuyền không chỉ là phụ kiện thời trang, mà còn là biểu tượng của phong cách và cá tính của người đeo.</p>
+                        </div>
+                        <div class="story-image">
+                            <img src="uploads/day2.webp" alt="Dây chuyền nam cao cấp">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Giá trị cốt lõi -->
+            <section class="values-section">
+                <div class="container">
+                    <h2>Giá Trị Cốt Lõi</h2>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <i class="fas fa-heart"></i>
+                            <h3>Tận Tâm</h3>
+                            <p>Luôn đặt lợi ích và trải nghiệm của khách hàng lên hàng đầu trong mọi quyết định.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-award"></i>
+                            <h3>Chất Lượng</h3>
+                            <p>Cam kết cung cấp sản phẩm chất lượng cao với giá cả hợp lý nhất.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <h3>Sáng Tạo</h3>
+                            <p>Không ngừng sáng tạo và cập nhật xu hướng thời trang mới nhất.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-handshake"></i>
+                            <h3>Uy Tín</h3>
+                            <p>Xây dựng niềm tin với khách hàng thông qua dịch vụ và sản phẩm chất lượng.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="content__footer">
+                <div class="content__footer__left">
+                    <div class="logo__footer">
+                        <img src="uploads/logo.png" alt="Dây Chuyền Nam" />
+                    </div>
+                    <div class="text__footer">
+                        <p>
+                            Chuyên cung cấp dây chuyền nam thời trang cao cấp với chất liệu Titan, Bạc 925. 
+                            Đa dạng mẫu mã, chất lượng đảm bảo, giao hàng toàn quốc.
+                        </p>
+                    </div>
+                    <div class="social__footer">
+                        <a href="#"><img src="uploads/logo-instagram 1.png" alt="Instagram" /></a>
+                        <a href="#"><img src="uploads/logo1.png" alt="Facebook" /></a>
+                        <a href="#"><img src="uploads/logo2.png" alt="Twitter" /></a>
+                        <a href="#"><img src="uploads/logo3.png" alt="YouTube" /></a>
+                    </div>
+                </div>
+                <div class="content__footer__right">
+                    <div class="content__footer__right__item">
+                        <h4>Danh mục sản phẩm</h4>
+                        <ul>
+                            <li><a href="#">Dây chuyền Titan</a></li>
+                            <li><a href="#">Dây chuyền Bạc</a></li>
+                            <li><a href="#">Dây chuyền Thánh giá</a></li>
+                            <li><a href="#">Dây chuyền Chữ cái</a></li>
+                        </ul>
+                    </div>
+                    <div class="content__footer__right__item">
+                        <h4>Hỗ trợ khách hàng</h4>
+                        <ul>
+                            <li><a href="#">Hướng dẫn mua hàng</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                            <li><a href="#">Bảo hành sản phẩm</a></li>
+                            <li><a href="#">Liên hệ tư vấn</a></li>
+                        </ul>
+                    </div>
+                    <div class="content__footer__right__item">
+                        <h4>Thông tin liên hệ</h4>
+                        <ul>
+                                                         <li><i class="fas fa-phone"></i> 0585634738</li>
+                             <li><i class="fas fa-envelope"></i> lntien111203@gmail.com</li>
+                             <li><i class="fas fa-map-marker-alt"></i> 89 Phạm Văn Đồng, Cầu Giấy, Hà Nội</li>
+                            <li><i class="fas fa-clock"></i> 8:00 - 22:00 (T2-CN)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="copyriht">© 2024 Dây Chuyền Nam. Tất cả quyền được bảo lưu.</p>
+    </footer>
+
+         <script src="js/auth.js"></script>
+     <script src="js/cart.js"></script>
+     <script>
+         // Cập nhật UI khi đăng nhập
+         document.addEventListener('DOMContentLoaded', function() {
+             // Cập nhật auth UI
+             if (typeof authManager !== 'undefined') {
+                 authManager.updateAuthUI();
+             } else {
+                 const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+                 if (currentUser) {
+                     const authButtons = document.querySelector('.auth__buttons');
+                     authButtons.innerHTML = `
+                         <a href="profile.html" class="user-info">
+                             <i class="fas fa-user"></i>
+                             ${currentUser.fullname}
+                         </a>
+                         <button class="btn-logout" onclick="logout()">
+                             <i class="fas fa-sign-out-alt"></i>
+                             Đăng xuất
+                         </button>
+                     `;
+                 }
+             }
+             
+             // Cập nhật cart UI
+             if (typeof cartManager !== 'undefined') {
+                 cartManager.updateCartUI();
+             }
+         });
+         
+         // Hàm logout cho trường hợp authManager chưa load
+         function logout() {
+             localStorage.removeItem('currentUser');
+             window.location.href = 'index.html';
+         }
+     </script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin tài khoản - TIEN LT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .profile-container {
+            min-height: calc(100vh - 200px);
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .profile-card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .profile-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+        
+        .profile-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .profile-header h2 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .profile-info {
+            margin-bottom: 30px;
+        }
+        
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #e1e5e9;
+        }
+        
+        .info-item:last-child {
+            border-bottom: none;
+        }
+        
+        .info-label {
+            font-weight: 500;
+            color: #333;
+        }
+        
+        .info-value {
+            color: #666;
+        }
+        
+        .profile-actions {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .btn-action {
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-edit {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+        
+        .btn-edit:hover {
+            background: #5a6fd8;
+            transform: translateY(-2px);
+        }
+        
+        .btn-logout-profile {
+            background: transparent;
+            color: #e74c3c;
+            border-color: #e74c3c;
+        }
+        
+        .btn-logout-profile:hover {
+            background: #e74c3c;
+            color: white;
+        }
+        
+        .welcome-message {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .welcome-message h3 {
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        
+        .welcome-message p {
+            opacity: 0.9;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="content__header">
+                <div class="logo__header">
+                    <a href="index.html">
+                        <img src="uploads/logo.png" alt="TIEN LT" style="width: 53px">
+                    </a>
+                </div>
+                <div class="menu__header">
+                    <nav>
+                        <ul class="nav__link">
+                            <li><a href="index.html">Trang chủ</a></li>
+                            <li><a href="">Giới thiệu</a></li>
+                            <li><a href="">Sản phẩm</a></li>
+                            <li><a href="">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="card__head">
+                    <div class="card" id="popup_card">
+                        <img src="uploads/Group 16.png" alt="" />
+                        <span>2</span>
+                    </div>
+                </div>
+                <div class="auth__buttons">
+                    <a href="login.html" class="btn-login">Đăng nhập</a>
+                    <a href="register.html" class="btn-register">Đăng ký</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="profile-container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <h2>Thông tin tài khoản</h2>
+                <p>Quản lý thông tin cá nhân của bạn</p>
+            </div>
+            
+            <div class="welcome-message">
+                <h3>Chào mừng bạn!</h3>
+                <p>Cảm ơn bạn đã tham gia cộng đồng TIEN LT</p>
+            </div>
+            
+            <div class="profile-info" id="profileInfo">
+                <!-- Thông tin sẽ được điền bằng JavaScript -->
+            </div>
+            
+            <div class="profile-actions">
+                <button class="btn-action btn-edit" onclick="editProfile()">
+                    <i class="fas fa-edit"></i>
+                    Chỉnh sửa thông tin
+                </button>
+                <button class="btn-action btn-logout-profile" onclick="authManager.logout()">
+                    <i class="fas fa-sign-out-alt"></i>
+                    Đăng xuất
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <h3 class="name_website">TIEN LT</h3>
+                    <div>
+                        <img src="uploads/logo.png" alt style="width: 53px" />
+                    </div>
+                    <p>Chuyên cung cấp phụ kiện nam chất lượng cao</p>
+                </div>
+                <div class="col-4">
+                    <h3 class="title">Danh mục</h3>
+                    <ul>
+                        <li><a href="">Dây chuyền</a></li>
+                        <li><a href="">Nhẫn</a></li>
+                        <li><a href="">Vòng tay</a></li>
+                        <li><a href="">Phụ kiện khác</a></li>
+                    </ul>
+                </div>
+                <div class="col-4">
+                    <h3 class="title">Hỗ trợ</h3>
+                    <ul>
+                        <li><a href="">Chính sách bảo hành</a></li>
+                        <li><a href="">Hướng dẫn mua hàng</a></li>
+                        <li><a href="">Liên hệ</a></li>
+                        <li><a href="">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p class="copyriht">Website design By Bee @Nocopyright</p>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script>
+        // Kiểm tra đăng nhập
+        function checkAuth() {
+            const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+            if (!currentUser) {
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            // Cập nhật UI
+            const authButtons = document.querySelector('.auth__buttons');
+            authButtons.innerHTML = `
+                <span class="user-info">
+                    <i class="fas fa-user"></i>
+                    ${currentUser.fullname}
+                </span>
+                <button class="btn-logout" onclick="authManager.logout()">
+                    <i class="fas fa-sign-out-alt"></i>
+                    Đăng xuất
+                </button>
+            `;
+            
+            // Hiển thị thông tin profile
+            displayProfileInfo(currentUser);
+        }
+        
+        function displayProfileInfo(user) {
+            const profileInfo = document.getElementById('profileInfo');
+            profileInfo.innerHTML = `
+                <div class="info-item">
+                    <span class="info-label">Họ và tên:</span>
+                    <span class="info-value">${user.fullname}</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Email:</span>
+                    <span class="info-value">${user.email}</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Số điện thoại:</span>
+                    <span class="info-value">${user.phone}</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Ngày tham gia:</span>
+                    <span class="info-value">${new Date().toLocaleDateString('vi-VN')}</span>
+                </div>
+            `;
+        }
+        
+        function editProfile() {
+            alert('Tính năng chỉnh sửa thông tin đang được phát triển!');
+        }
+        
+        // Khởi tạo trang
+        document.addEventListener('DOMContentLoaded', checkAuth);
+    </script>
+</body>
+</html>
